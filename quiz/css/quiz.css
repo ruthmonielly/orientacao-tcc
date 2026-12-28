@@ -1,0 +1,130 @@
+/* Quiz em tela cheia. Usa as cores, fontes e componentes de style.css. */
+body{background:var(--papel)}
+.na-capa,.perguntando:not(.no-resultado){overflow:hidden}
+
+/* capa dura: gira na lombada, à esquerda */
+.capa-dura{position:fixed;inset:0;z-index:5;display:grid;grid-template-rows:auto minmax(0,1fr);overflow:hidden;background:linear-gradient(90deg,#3f0a18 0,var(--vinho-escuro) .55rem,#8a2640 .75rem,var(--vinho) 1.5rem);color:#fff;transform-origin:0 50%;transform:perspective(2200px);backface-visibility:hidden;transition:transform 1s cubic-bezier(.6,.02,.25,1),visibility 0s 1s}
+body:not(.na-capa) .capa-dura{transform:perspective(2200px) rotateY(-100deg);visibility:hidden}
+.capa-dura :focus-visible{outline-color:var(--marca-texto)}
+.capa-dura .marca span{color:#ffffffc7}
+.capa-dura__texto{display:grid;gap:clamp(1.25rem,4svh,2.5rem);padding:1.25rem 1.5rem 0 2.25rem}
+.capa-dura h1{font-size:clamp(2.45rem,min(5.4vw,9svh),5rem);max-width:9.5em}
+.capa-dura .chamada{margin-block:1rem 1.4rem}
+.capa-dura .nota{margin-top:.9rem;color:#ffffffd1}
+.capa-dura .botao{min-width:min(100%,15rem)}
+.capa-dura__foto{justify-self:center;height:max(100%,20rem);width:auto;max-width:none;margin-top:1rem;object-fit:cover;object-position:50% 0}
+
+/* mesa com o documento em cima e a pergunta embaixo */
+.quiz{display:grid;grid-template-rows:minmax(8.5rem,1fr) auto;height:100svh}
+.mesa{position:relative;overflow:hidden;background:var(--mesa);padding:1.5rem 1.25rem 0}
+.documento{background:var(--papel);padding:1.5rem 1.4rem 1.75rem;box-shadow:0 1px 2px #1b244022,0 24px 50px -30px #1b244066;font-family:var(--serifa);transition:transform .8s var(--suave)}
+.documento__tipo{padding-bottom:1rem;font-size:1.05rem;color:var(--tinta-2)}
+.documento h2{margin:1.35rem 0 .5rem;font-size:1.35rem;letter-spacing:-.01em}
+.documento .roteiro{margin-bottom:1.35rem}
+.documento__linha{display:flex;align-items:baseline;gap:.6rem;font-size:1.15rem}
+.documento__linha b{flex:1;min-height:1.6em;border-bottom:1px solid #858BA0;font-weight:600}
+.roteiro li{transition:color .3s}
+.roteiro .agora{background:linear-gradient(var(--marca-texto),var(--marca-texto)) 0/100% 100% no-repeat}
+#comentario{position:absolute;right:.75rem;bottom:.75rem;width:min(17rem,76%);padding:.6rem .85rem .7rem;box-shadow:0 14px 30px -16px #1b2440a0}
+#comentario .balao__autor{margin-bottom:.15rem}
+#comentario .balao__autor img{width:22px;height:22px}
+
+/* pergunta */
+.quiz .folha--form{min-height:0;padding:1.15rem 1.25rem max(.75rem,env(safe-area-inset-bottom));background:var(--papel);box-shadow:0 -12px 30px -22px #1b244099;position:relative}
+.quiz .andamento{margin-bottom:1rem}
+.quiz .pergunta{margin-bottom:.35rem}
+.quiz .em-passos :is(legend,.passo__titulo){margin-bottom:.9rem;font-size:clamp(1.6rem,3.2vw,2.6rem);line-height:1.08}
+.quiz .fichinhas{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.quiz [data-pergunta=curso] label:last-child{grid-column:1/-1}
+.quiz .fichinhas span{flex-direction:column;align-items:flex-start;justify-content:center;height:100%;min-height:3.1rem;padding:.4rem .85rem;font-size:1.0625rem;font-weight:700;line-height:1.2}
+.quiz .fichinhas small{display:none;margin-top:.2rem;font-size:1rem;font-weight:400;color:var(--tinta-2)}
+.quiz .fichinhas :checked+span small{color:inherit}
+.outro{margin-top:.9rem}
+.outro label{display:block;margin-bottom:.4rem}
+.outro input[type=text]{margin-bottom:.5rem}
+/* O toque já avança. O botão aparece para quem usa o teclado ou volta a uma pergunta respondida. */
+.quiz form:not(.no-fim) .form__acoes{min-height:3.5rem}
+.quiz form:not(.no-fim):not(:has(.pergunta:not([hidden]) :checked)) #enviar{visibility:hidden}
+.quiz [data-pergunta=paginas] .campo-paginas{grid-column:1/-1}
+.quiz [data-pergunta=paginas] .campo-paginas label{display:block;margin-bottom:.4rem}
+.quiz [data-pergunta=paginas] .campo-paginas input[type=text]{position:static;display:block;width:100%;opacity:1;cursor:text;margin-bottom:.5rem}
+.quiz [data-pergunta=paginas] .fichinhas>label:last-child{grid-column:1/-1}
+.quiz form:not(.no-fim):has(.pergunta:not([hidden]) input[name=paginas_numero]:not(:placeholder-shown)) #enviar{visibility:visible}
+.perguntando:not(.no-resultado) .aviso{display:none}
+
+/* resultado: o documento pronto e o comentário dela */
+.no-resultado .quiz{height:auto;grid-template-rows:auto auto}
+.no-resultado .mesa{padding-bottom:1.75rem}
+.no-resultado #comentario{display:none}
+.no-resultado .folha--form{padding-block:2rem 2.5rem;box-shadow:none}
+.no-resultado .resultado .balao{padding:0;border:0;font-size:1.125rem}
+.quiz .resultado~input{margin-bottom:.75rem}
+.quiz .form__acoes~.nota{margin-top:1rem}
+.quiz form:not(.no-fim) .form__acoes~.nota{display:none}
+
+.mensagens{display:flex;gap:1.25rem;margin:2rem -1.25rem .5rem;padding:.5rem 1.25rem 1.75rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:1.25rem}
+.mensagens li{flex:0 0 min(80vw,22rem);display:grid;gap:1.25rem;align-content:start;scroll-snap-align:start}
+.mensagens img{width:100%;border-radius:.75rem;box-shadow:0 1px 2px #1b244026,0 18px 34px -22px #1b244080}
+.quem{display:grid;gap:2.25rem;align-items:start}
+.quem p{margin-top:1.1rem}
+.quem details p{margin-top:0}
+.quem details:first-of-type{margin-top:1.5rem}
+.quem .botao{margin-top:2rem}
+#depois .rodape{padding-bottom:3.5rem}
+
+@media (max-width:899px){
+  .quem>img{width:min(78%,22rem)}
+  .quem .botao{width:100%}
+}
+/* telas baixas: a pergunta tem prioridade sobre o documento */
+@media (max-width:899px) and (max-height:700px){
+  /* enquanto a pessoa escreve o curso, o comentário não cobre a linha do documento */
+  .quiz:has([data-pergunta=curso]:not([hidden]) .outro:not([hidden])) #comentario{display:none}
+  .quiz .andamento{margin-bottom:.6rem}
+  .quiz .em-passos legend{font-size:1.45rem;margin-bottom:.6rem}
+  .quiz .fichinhas{gap:.4rem}
+  .quiz .fichinhas span{min-height:2.75rem;font-size:1rem}
+  .quiz form:not(.no-fim) .form__acoes{min-height:2.75rem}
+  .quiz form:not(.no-fim) .form__acoes>*{min-height:2.75rem}
+}
+@media (min-width:900px){
+  .capa-dura{grid-template:minmax(0,1fr)/1.25fr 1fr;align-items:stretch}
+  .capa-dura__texto{grid-template-rows:auto 1fr;padding:2rem 2rem 3rem max(4rem,(100vw - 74rem)/2)}
+  .capa-dura__texto>div{align-self:center}
+  .capa-dura__foto{align-self:end;height:94svh;margin:0;object-fit:contain;object-position:50% 100%}
+  .quiz{grid-template:minmax(0,1fr)/1fr 1.15fr}
+  .mesa{display:grid;place-items:center;padding:2rem}
+  .documento{width:min(29rem,100%);padding:2.5rem 2.6rem 2.75rem;transform:none!important}
+  .documento .roteiro li{padding-block:.42rem}
+  #comentario{right:auto;left:calc(50% + 3rem);bottom:max(1rem,calc(50% - 19.5rem));width:min(17rem,calc(50% - 4rem))}
+  .quiz .folha--form{align-content:center;grid-template-rows:auto auto auto;padding:2rem max(3rem,(100vw - 78rem)/2) 2rem clamp(3rem,6vw,6rem);overflow-y:auto;box-shadow:none}
+  .quiz .andamento{margin-bottom:2rem}
+  .quiz .em-passos :is(legend,.passo__titulo){margin-bottom:1.5rem}
+  .quiz .fichinhas{gap:.65rem}
+  .quiz .fichinhas span{min-height:4rem;padding-inline:1.1rem;font-size:1.125rem}
+  .quiz .fichinhas small{display:block}
+  .quiz .pergunta{margin-bottom:1.25rem}
+  .no-resultado .quiz{grid-template:auto/1fr 1.15fr;min-height:100svh}
+  .no-resultado .mesa{position:sticky;top:0;height:100svh;padding:2rem}
+  .no-resultado .folha--form{overflow:visible;padding-block:4rem}
+  .mensagens{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-inline:0;padding-inline:0;overflow:visible}
+  .quem{grid-template-columns:1fr 1.6fr;gap:5rem}
+}
+@media (min-width:600px) and (max-width:899px) and (min-height:900px){
+  .mesa{display:grid;place-items:center;padding:1.5rem}
+  .documento{width:29rem;transform:none!important}
+  #comentario{right:calc(50% - 17rem);bottom:calc(50% - 16.5rem)}
+}
+/* celular deitado: não cabe tudo, então a página rola */
+@media (max-height:540px){
+  .capa-dura{overflow-y:auto}
+  .capa-dura h1{font-size:2.2rem}
+  .na-capa,.perguntando:not(.no-resultado){overflow:auto}
+  .quiz,.quiz .folha--form{height:auto;overflow:visible}
+  .quiz:not(:has(.no-fim)) .mesa{height:8.5rem}
+}
+@media (min-width:600px) and (max-width:899px) and (max-height:540px){
+  .capa-dura{grid-template:minmax(0,1fr)/1.5fr 1fr}
+  .capa-dura__foto{height:100%;min-height:0}
+}
+@media (prefers-reduced-motion:reduce){.capa-dura{transition:none}}

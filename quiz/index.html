@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O que falta para o seu TCC ficar pronto? | Orientação com a Dra. Ruth Moniélly</title>
+<meta name="description" content="Responda cinco perguntas e veja na hora o que priorizar no seu TCC. Orientação, revisão, formatação ABNT e treino para a banca com a Dra. Ruth Moniélly.">
+<meta name="theme-color" content="#74182F">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="O que falta para o seu TCC ficar pronto?">
+<meta property="og:description" content="Responda cinco perguntas e veja na hora o que priorizar, com a Dra. Ruth Moniélly.">
+<meta property="og:url" content="https://quiz.draruthmonielly.com.br/">
+<meta property="og:image" content="https://quiz.draruthmonielly.com.br/assets/fotos/og.jpg">
+<link rel="icon" href="assets/icone.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fontes/stix-two-text.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fontes/atkinson-hyperlegible-next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/quiz.css">
+<script src="js/config.js" defer></script>
+<script src="js/contato.js" defer></script>
+<script src="js/quiz.js" defer></script>
+<noscript><style>.capa-dura{position:static}</style></noscript>
+</head>
+<body class="na-capa">
+<svg hidden>
+  <symbol id="zap" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a9.9 9.9 0 0 0-8.5 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 1.8a8.1 8.1 0 1 1-4.2 15.1l-.3-.2-3 .8.8-3-.2-.3A8.1 8.1 0 0 1 12 3.800Zm-3.400 4c-.2 0-.5.1-.7.4-.3.300-.9.900-.9 2.100s.9 2.500 1 2.600c.1.200 1.800 2.800 4.400 3.900 2.200.9 2.600.7 3.100.7.500-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.2-1.200-.1-.1-.3-.2-.500-.3l-1.700-.8c-.3-.1-.4-.1-.6.1l-.8 1c-.1.200-.300.200-.5.100-.3-.100-1.100-.4-2-1.200-.8-.7-1.300-1.500-1.400-1.800-.2-.2 0-.4.100-.5l.4-.5.200-.4v-.4l-.8-1.900c-.2-.5-.4-.5-.6-.5h-.6Z"/></symbol>
+</svg>
+
+<!-- Abertura: a capa dura do trabalho -->
+<header class="capa-dura" id="capa">
+  <div class="capa-dura__texto">
+    <p class="marca"><strong>Ruth Moniélly</strong><span>Orientação de TCC</span></p>
+    <div>
+      <h1>O que falta para o seu TCC ficar pronto?</h1>
+      <p class="chamada">Responda cinco perguntas. Eu mostro em que ponto você está e o que fazer primeiro.</p>
+      <button type="button" class="botao botao--claro" id="comecar">Começar</button>
+      <p class="nota">Você vê o resultado antes de informar o seu nome.</p>
+    </div>
+  </div>
+  <img class="capa-dura__foto" src="assets/fotos/ruth-recorte-721.webp" srcset="assets/fotos/ruth-recorte-480.webp 480w, assets/fotos/ruth-recorte-721.webp 721w" sizes="(min-width: 900px) 520px, 300px" width="721" height="1277" alt="Dra. Ruth Moniélly sorrindo, de braços cruzados" fetchpriority="high">
+</header>
+
+<main class="quiz" id="quiz">
+  <div class="mesa" id="mesa">
+    <div class="documento" id="documento">
+      <p class="documento__tipo">Trabalho de Conclusão de Curso</p>
+      <p class="documento__linha" id="doc-area"><span>Área</span><b></b></p>
+      <h2>Sumário</h2>
+      <ol class="roteiro" id="roteiro"></ol>
+      <p class="documento__linha" id="doc-prazo"><span>Entrega</span><b></b></p>
+    </div>
+    <div class="balao" id="comentario" aria-live="polite">
+      <p class="balao__autor"><img src="assets/fotos/ruth-avatar.webp" width="28" height="28" alt="">Ruth Moniélly</p>
+      <p id="fala">Responda e eu comento aqui.</p>
+    </div>
+  </div>
+  <form id="form" class="folha--form">
+      <div class="andamento" id="andamento" hidden><span aria-live="polite"></span></div>
+      <fieldset class="pergunta" data-pergunta="curso">
+        <legend>Qual é a área do seu curso?</legend>
+        <div class="fichinhas">
+          <label><input type="radio" name="curso" required value="Saúde"><span>Saúde<small>Enfermagem, Psicologia, Nutrição</small></span></label>
+          <label><input type="radio" name="curso" required value="Direito"><span>Direito</span></label>
+          <label><input type="radio" name="curso" required value="Educação"><span>Educação<small>Pedagogia e licenciaturas</small></span></label>
+          <label><input type="radio" name="curso" required value="Engenharia e tecnologia"><span>Engenharia e tecnologia<small>Civil, Computação, Arquitetura</small></span></label>
+          <label><input type="radio" name="curso" required value="Gestão"><span>Gestão<small>Administração, Contábeis</small></span></label>
+          <label><input type="radio" name="curso" required value="Humanas e sociais"><span>Humanas e sociais<small>Serviço Social, Comunicação</small></span></label>
+          <label><input type="radio" name="curso" required value="Outra"><span>Outra área</span></label>
+        </div>
+        <div class="outro" id="outro" hidden>
+          <label for="curso_outro">Qual é o seu curso?</label>
+          <input id="curso_outro" name="curso_outro" type="text" autocomplete="off" maxlength="80" enterkeyhint="next" placeholder="Ex.: Gastronomia" required disabled>
+        </div>
+      </fieldset>
+      <fieldset class="pergunta" data-pergunta="etapa">
+        <legend>Em que etapa do TCC você está?</legend>
+        <div class="fichinhas">
+          <label><input type="radio" name="etapa" required value="Ainda não comecei"><span>Ainda não comecei</span></label>
+          <label><input type="radio" name="etapa" required value="Tema e projeto"><span>Tema e projeto</span></label>
+          <label><input type="radio" name="etapa" required value="Referencial teórico"><span>Referencial teórico</span></label>
+          <label><input type="radio" name="etapa" required value="Metodologia"><span>Metodologia</span></label>
+          <label><input type="radio" name="etapa" required value="Resultados"><span>Resultados</span></label>
+          <label><input type="radio" name="etapa" required value="Revisão e formatação"><span>Revisão e formatação</span></label>
+          <label><input type="radio" name="etapa" required value="Banca"><span>Banca</span></label>
+          <label><input type="radio" name="etapa" required value="Correções do orientador"><span>Correções do orientador</span></label>
+        </div>
+      </fieldset>
+          <fieldset class="pergunta" data-pergunta="paginas">
+      <legend class="passo-titulo">Quantas páginas o seu trabalho precisa ter?</legend>
+      <div class="fichinhas">
+        <div class="campo-paginas">
+          <label for="paginas_numero">Número de páginas</label>
+          <input type="text" name="paginas_numero" id="paginas_numero" inputmode="numeric" pattern="[0-9]+" maxlength="4" placeholder="Ex.: 30" autocomplete="off" aria-label="Número de páginas">
+        </div>
+        <label><input type="radio" name="paginas" value="Não sei"><span>Não sei</span></label>
+      </div>
+    </fieldset>
+    <fieldset class="pergunta" data-pergunta="trava">
+        <legend>O que mais está travando você?</legend>
+        <div class="fichinhas" id="travas">
+          <label data-para="01"><input type="radio" name="trava" required value="Não sei por onde começar"><span>Não sei por onde começar</span></label>
+          <label data-para="234"><input type="radio" name="trava" required value="Travei e não consigo avançar"><span>Travei e não consigo avançar</span></label>
+          <label data-para="01237"><input type="radio" name="trava" required value="Não entendo a metodologia"><span>Não entendo a metodologia</span></label>
+          <label data-para="01234567"><input type="radio" name="trava" required value="Meu orientador não responde"><span>Meu orientador não responde</span></label>
+          <label data-para="123457"><input type="radio" name="trava" required value="Recebi correções e não sei resolver"><span>Recebi correções e não sei resolver</span></label>
+          <label data-para="123457"><input type="radio" name="trava" required value="As normas da ABNT"><span>As normas da ABNT</span></label>
+          <label data-para="6"><input type="radio" name="trava" required value="Não sei montar os slides"><span>Não sei montar os slides</span></label>
+          <label data-para="4567"><input type="radio" name="trava" required value="Medo da banca"><span>Medo da banca</span></label>
+          <label data-para="01234567"><input type="radio" name="trava" required value="Falta de tempo"><span>Falta de tempo</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="pergunta" data-pergunta="prazo">
+        <legend>Quando você precisa entregar?</legend>
+        <div class="fichinhas">
+          <label><input type="radio" name="prazo" required value="Este mês"><span>Este mês</span></label>
+          <label><input type="radio" name="prazo" required value="De 1 a 3 meses"><span>De 1 a 3 meses</span></label>
+          <label><input type="radio" name="prazo" required value="Mais de 3 meses"><span>Mais de 3 meses</span></label>
+          <label><input type="radio" name="prazo" required value="Ainda não sei"><span>Ainda não sei</span></label>
+        </div>
+      </fieldset>
+      <div class="pergunta">
+      <div class="resultado" id="resultado" hidden>
+        <h3 class="passo__titulo" id="resultado-titulo"></h3>
+        <div class="balao">
+          <p class="balao__autor"><img src="assets/fotos/ruth-avatar.webp" width="28" height="28" alt="" loading="lazy" decoding="async">Ruth Moniélly</p>
+          <dl id="conselhos"></dl>
+        </div>
+      </div>
+      <label for="nome">Quer um orçamento? Diga o seu nome</label>
+      <input id="nome" name="nome" type="text" autocomplete="name" autocapitalize="words" maxlength="80" required>
+      <details class="previa__caixa"><summary>Ver a mensagem que será enviada</summary>
+      <p class="previa" id="previa">Olá, Dra. Ruth! Quero um orçamento de orientação para o meu TCC.</p></details>
+      </div>
+      <input class="isca" name="site" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="form__acoes">
+        <button class="voltar" id="voltar" type="button" hidden>Voltar</button>
+        <button class="botao" id="enviar" type="submit"><svg aria-hidden="true"><use href="#zap"/></svg><span>Enviar pelo WhatsApp</span></button>
+      </div>
+      <p class="nota">Guardamos suas respostas para preparar o atendimento. <a href="privacidade.html" target="_blank">Política de privacidade</a></p>
+      <p class="pronto" id="pronto" role="status" hidden>O WhatsApp abriu em outra aba. Não abriu? <button type="button" id="pronto-link">Abrir a conversa</button></p>
+    </form>
+</main>
+
+<!-- Aparece junto com o resultado -->
+<div id="depois" hidden>
+<section class="secao secao--papel">
+  <div class="miolo">
+    <h2>O que os alunos me escrevem depois da banca</h2>
+    <ul class="mensagens">
+      <li><img src="assets/provas/banca.webp" width="500" height="802" loading="lazy" decoding="async" alt="Mensagens de aluno: Não poderia deixar de vir aqui, bom dia né. Eu passei. Eu PASSEI. Apresentei agora a banca, encantaram com o slide e disseram que o trabalho ficou impecável. Eu juro, eu achava que ia ser humilhado de novo. Tu acredita que o examinador se levantou e disse: essa apresentação e este trabalho merece que eu me levante. Já pensou. Ele se levantou, e falou que há muito tempo não via um trabalho com tanta dedicação nos detalhes."></li>
+      <li><img src="assets/provas/nota10.webp" width="544" height="676" loading="lazy" decoding="async" alt="Conversa. Aluno: Oi, bom dia. Entrei no sistema agora. 10. Ruth, eu tô sem acreditar. Obrigado demais. Eu tava com medo de dar errado de novo. Ruth: Bom dia minha querida. Eu lembro que você tinha me contado. Então você não estava difícil, estava se protegendo. Aluno: Sim. Eu já tinha caído em golpe, então eu fiquei com o pé atrás."></li>
+      <li><img src="assets/provas/aprovada.webp" width="494" height="376" loading="lazy" decoding="async" alt="Mensagens de aluna: Vim te contar a novidade! Eu fui aprovada! Ruth, eu quase desisti, sério. Depois do que eu já passei com gente prometendo e sumindo. Você me mostrou que ainda existem pessoas que a gente pode confiar, que faz bom trabalho."><img src="assets/provas/artigo.webp" width="432" height="184" loading="lazy" decoding="async" alt="Mensagem de aluna: Oi! Passo para agradecer a ajuda com o artigo. Deu tudo certo: fui aprovada com nota dez no TCC! Muito obrigada!"></li>
+    </ul>
+    <p class="nota">Mensagens que publiquei no Instagram, no perfil @tcc.comdraruth, sem identificar ninguém.</p>
+  </div>
+</section>
+<section class="secao secao--mesa">
+  <div class="miolo quem">
+    <img src="assets/fotos/ruth-mesa-960.webp" srcset="assets/fotos/ruth-mesa-560.webp 560w, assets/fotos/ruth-mesa-960.webp 960w" sizes="(min-width: 900px) 420px, 90vw" width="960" height="1280" alt="Dra. Ruth sentada à mesa com um livro aberto" loading="lazy" decoding="async">
+    <div>
+      <h2>Quem corrige o seu trabalho sou eu</h2>
+      <p>Sou Ruth Moniélly, formada em Direito pelo Centro Universitário UniBRAS Montes Belos e assessora acadêmica há mais de 9 anos. Você fala comigo do primeiro contato até a defesa.</p>
+      <details><summary><span>Você escreve o TCC por mim?</span></summary><div><p>Não. Na orientação, quem escreve é você. Eu ajudo a organizar as ideias, indico fontes, corrijo o que você produziu e explico cada ajuste. Assim o trabalho é seu e você sabe defendê-lo.</p></div></details>
+      <details><summary><span>E se o meu orientador pedir mudanças?</span></summary><div><p>Encaminhe o arquivo com os comentários dele. Cada parte enviada inclui uma rodada de ajustes após a devolutiva. Se for preciso refazer além disso, aviso o valor antes.</p></div></details>
+      <details><summary><span>Você garante a minha aprovação?</span></summary><div><p>Não, porque a nota é decisão da banca. O que eu garanto é o que combinamos: leitura cuidadosa, comentários claros e resposta dentro do prazo.</p></div></details>
+      <details><summary><span>Em quanto tempo você responde?</span></summary><div><p>Em até 4 horas no horário útil e em até 12 horas fora dele, considerando dias úteis.</p></div></details>
+      <a class="botao" href="#nome" id="pedir">Pedir o meu orçamento</a>
+    </div>
+  </div>
+</section>
+<footer class="rodape">
+  <div class="miolo rodape__linha">
+    <p class="marca"><strong>Ruth Moniélly</strong><span>Assessoria acadêmica</span></p>
+    <p>WhatsApp (64) 99676-2041<br><a href="mailto:draruthmonielly@gmail.com">draruthmonielly@gmail.com</a></p>
+    <p>Atendimento online em todo o Brasil<br><a href="privacidade.html">Política de privacidade</a></p>
+  </div>
+</footer>
+</div>
+
+<div class="aviso" id="aviso" role="region" aria-label="Cookies" hidden>
+  <p>Podemos usar cookies do Google e da Meta para medir as visitas e os anúncios, e mostrá-los a quem precisa de orientação? <a href="privacidade.html">Saiba mais</a></p>
+  <div><button type="button" class="botao botao--menor" data-aceita="nao">Recusar</button><button type="button" class="botao botao--menor" data-aceita="sim">Aceitar</button></div>
+</div>
+</body>
+</html>
