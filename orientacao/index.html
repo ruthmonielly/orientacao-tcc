@@ -1,1 +1,170 @@
-<!-- placeholder - will be replaced by upload -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Orientação de TCC passo a passo | Dra. Ruth Moniélly</title>
+<meta name="description" content="Orientação individual de TCC passo a passo: você escreve o seu trabalho, eu oriento cada etapa. Aulas de metodologia científica e de normas ABNT, revisão do seu texto e treino para a banca.">
+<style>
+  :root{
+    --navy:#0F2340; --burgundy:#6E1423; --gold:#C9A86A; --gold-soft:#e6d7b8; --cream:#F7F3EC; --ink:#22344d;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family: Georgia, 'Times New Roman', Times, serif; background:var(--cream); color:var(--ink); line-height:1.6;}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px;}
+
+  header{position:sticky;top:0;z-index:10;background:rgba(15,35,64,.97);border-bottom:1px solid rgba(201,168,106,.45);}
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 0;flex-wrap:wrap;}
+  .brand{color:var(--cream);font-size:21px;letter-spacing:.5px;text-decoration:none;}
+  .brand .mono{color:var(--gold);border:1px solid var(--gold);border-radius:50%;display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;font-size:15px;margin-right:10px;vertical-align:middle;}
+  .btn{display:inline-block;text-decoration:none;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-weight:600;border-radius:999px;padding:15px 32px;font-size:16.5px;text-align:center;transition:transform .15s ease, background .15s ease;box-shadow:0 8px 22px rgba(15,35,64,.25);}
+  .btn:hover{transform:translateY(-2px);}
+  .btn-whats{background:#25D366;color:#08331b;}
+  .btn-whats:hover{background:#1eb856;}
+  .btn-small{padding:10px 20px;font-size:14.5px;box-shadow:none;}
+
+  .hero{background:
+      radial-gradient(700px 420px at 85% -10%, rgba(201,168,106,.28), rgba(201,168,106,0) 60%),
+      linear-gradient(155deg, var(--navy) 55%, var(--burgundy) 135%);
+    color:var(--cream);padding:64px 0 72px;overflow:hidden;}
+  .hero-inner{display:flex;gap:48px;align-items:center;flex-wrap:wrap;}
+  .hero-text{flex:1 1 420px;min-width:290px;}
+  .eyebrow{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:3px;font-size:12.5px;color:var(--gold);margin-bottom:18px;}
+  .hero-text h1{font-size:50px;line-height:1.1;font-weight:normal;margin-bottom:20px;}
+  .hero-text h1 em{font-style:italic;color:var(--gold);}
+  .hero-text p.lead{font-size:23px;line-height:1.45;margin-bottom:14px;color:#fdf9f0;}
+  .hero-text p{font-size:17.5px;color:#e9e1cf;margin-bottom:28px;}
+  .hero-photo{flex:0 1 330px;margin:0 auto;text-align:center;}
+  .photo-frame{position:relative;display:inline-block;}
+  .photo-frame::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:2px solid var(--gold);border-radius:170px 170px 22px 22px;opacity:.85;}
+  .photo-frame img{position:relative;width:100%;max-width:330px;height:auto;display:block;border-radius:170px 170px 22px 22px;border:4px solid var(--gold-soft);box-shadow:0 24px 50px rgba(0,0,0,.35);}
+  .photo-caption{margin-top:22px;font-size:15.5px;color:var(--gold-soft);font-style:italic;}
+
+  .numbers{background:var(--navy);border-top:1px solid rgba(201,168,106,.5);border-bottom:1px solid rgba(201,168,106,.5);}
+  .numbers-inner{display:flex;flex-wrap:wrap;}
+  .num{flex:1 1 240px;text-align:center;padding:28px 12px;color:var(--cream);}
+  .num + .num{border-left:1px solid rgba(201,168,106,.25);}
+  .num .big{display:block;font-size:31px;color:var(--gold);margin-bottom:4px;}
+  .num .small{font-size:14.5px;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#e9e1cf;}
+
+  section.block{padding:64px 0 10px;}
+  .kicker{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:3px;font-size:12px;color:var(--gold);text-align:center;margin-bottom:10px;}
+  section.block h2{font-size:36px;font-weight:normal;color:var(--navy);text-align:center;margin-bottom:12px;}
+  section.block h2 em{font-style:italic;color:var(--burgundy);}
+  .rule{width:74px;height:2px;background:var(--gold);margin:14px auto 26px;}
+  section.block p.center{max-width:760px;margin:0 auto 16px;text-align:center;font-size:17.5px;}
+
+  .steps{display:flex;gap:18px;flex-wrap:wrap;margin-top:8px;}
+  .step{flex:1 1 280px;background:#fff;border-radius:18px;padding:28px 24px;border-top:4px solid var(--gold);box-shadow:0 10px 26px rgba(15,35,64,.08);}
+  .step .n{font-size:30px;color:var(--gold);display:block;margin-bottom:8px;}
+  .step h3{font-size:20px;font-weight:normal;color:var(--burgundy);margin-bottom:8px;}
+  .step p{font-size:15.5px;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#3c4f68;}
+
+  .services{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-top:6px;}
+  .service{background:linear-gradient(170deg,#ffffff, #fbf7ee);border:1px solid #eadfc6;border-radius:18px;padding:26px 24px;box-shadow:0 8px 20px rgba(15,35,64,.06);}
+  .service h3{font-size:21px;font-weight:normal;color:var(--navy);margin-bottom:8px;}
+  .service h3::after{content:"";display:block;width:38px;height:2px;background:var(--gold);margin-top:8px;}
+  .service p{font-size:15.5px;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#3c4f68;}
+
+  .final{background:
+      radial-gradient(700px 420px at 15% -10%, rgba(201,168,106,.25), rgba(201,168,106,0) 60%),
+      linear-gradient(155deg, var(--navy) 55%, var(--burgundy) 135%);
+    color:var(--cream);text-align:center;padding:70px 0 78px;margin-top:70px;}
+  .final h2{font-size:38px;font-weight:normal;margin-bottom:14px;}
+  .final h2 em{font-style:italic;color:var(--gold);}
+  .final p{font-size:18px;color:#e9e1cf;max-width:640px;margin:0 auto 30px;}
+
+  footer{background:var(--navy);color:var(--cream);text-align:center;padding:24px 22px;font-size:14.5px;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;border-top:1px solid rgba(201,168,106,.4);}
+  footer a{color:var(--gold);text-decoration:none;}
+
+  @media (max-width:680px){
+    .hero{padding:42px 0 52px;}
+    .hero-text h1{font-size:36px;}
+    .hero-text p.lead{font-size:20px;}
+    section.block h2{font-size:29px;}
+    .final h2{font-size:30px;}
+    .num + .num{border-left:none;}
+    .brand{font-size:18px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap topbar">
+    <a class="brand" href="/"><span class="mono">RM</span>Dra. Ruth Moniélly</a>
+    <a class="btn btn-whats btn-small" href="https://wa.me/message/Z3CFVU5WH53MM1" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <div class="eyebrow">Orientação acadêmica individual</div>
+      <h1>Orientação de TCC <em>passo a passo</em></h1>
+      <p class="lead">Você escreve, eu oriento.</p>
+      <p>Quem escreve o trabalho é você. Eu acompanho cada etapa da sua escrita, leio o que você produziu, comento dentro do próprio texto, corrijo o rumo quando algo sai do caminho e te entrego o próximo passo com clareza. Assim você aprende o que está fazendo e chega à banca sabendo defender o seu próprio trabalho.</p>
+      <a class="btn btn-whats" href="https://wa.me/message/Z3CFVU5WH53MM1" target="_blank" rel="noopener">Quero orientação para o meu TCC</a>
+    </div>
+    <div class="hero-photo">
+      <div class="photo-frame">
+        <img src="/foto-06.jpg" alt="Dra. Ruth Moniélly">
+      </div>
+      <div class="photo-caption">Dra. Ruth Moniélly, orientadora acadêmica há mais de 9 anos</div>
+    </div>
+  </div>
+</div>
+
+<div class="numbers">
+  <div class="wrap numbers-inner">
+    <div class="num"><span class="big">+9 anos</span><span class="small">de experiência orientando trabalhos acadêmicos</span></div>
+    <div class="num"><span class="big">+3.000</span><span class="small">aprovações de alunos orientados por mim</span></div>
+    <div class="num"><span class="big">Até 4h</span><span class="small">de resposta em horário útil, e até 12h fora dele</span></div>
+  </div>
+</div>
+
+<section class="block">
+  <div class="wrap">
+    <div class="kicker">Como funciona</div>
+    <h2>Você escreve com <em>orientação</em>, não sozinho</h2>
+    <div class="rule"></div>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><h3>Você me conta onde está</h3><p>Seu curso, seu prazo e em que etapa do trabalho você está, mesmo que ainda não tenha escrito nada.</p></div>
+      <div class="step"><span class="n">2</span><h3>Eu monto o seu plano de escrita</h3><p>Você recebe a ordem das etapas e o que escrever em cada uma, com as explicações que faltam para destravar.</p></div>
+      <div class="step"><span class="n">3</span><h3>Você escreve e eu corrijo o rumo</h3><p>A cada parte que você escreve, eu leio, comento e aponto os ajustes, até o trabalho ficar consistente e você estar preparado para apresentar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="kicker">O que a orientação inclui</div>
+    <h2>Orientação <em>em cada etapa</em></h2>
+    <div class="rule"></div>
+    <div class="services">
+      <div class="service"><h3>Orientação individual de TCC</h3><p>Acompanhamento passo a passo do trabalho que você está escrevendo, do tema à conclusão, em qualquer curso, na graduação e na pós-graduação.</p></div>
+      <div class="service"><h3>Aulas de metodologia científica</h3><p>Tema, problema, objetivos, justificativa e método explicados de forma simples, para você construir a base do seu trabalho com entendimento.</p></div>
+      <div class="service"><h3>Aulas de normas ABNT</h3><p>Citações, referências e formatação ensinadas no seu próprio texto, para você aplicar a norma sabendo o porquê de cada regra.</p></div>
+      <div class="service"><h3>Revisão e formatação do seu texto</h3><p>Leitura, comentários e formatação do texto que você escreveu, com cada ajuste explicado para você aprender com a correção.</p></div>
+      <div class="service"><h3>Artigo, dissertação e tese</h3><p>O mesmo modelo de orientação para trabalhos de pós-graduação: você escreve, eu oriento cada etapa com o rigor que o seu programa exige.</p></div>
+      <div class="service"><h3>Treino para a banca</h3><p>Você treina a apresentação do seu próprio trabalho comigo, com as perguntas que a banca costuma fazer, até apresentar com segurança.</p></div>
+    </div>
+    <p class="center" style="margin-top:22px;">Atendimento individual, para todos os cursos, graduação e pós-graduação.</p>
+  </div>
+</section>
+
+<div class="final">
+  <div class="wrap">
+    <h2>Vamos conversar sobre <em>o seu trabalho?</em></h2>
+    <p>Me conte em que etapa você está que eu analiso a sua situação e te digo como a orientação pode te ajudar, em qual prazo e por qual valor.</p>
+    <a class="btn btn-whats" href="https://wa.me/message/Z3CFVU5WH53MM1" target="_blank" rel="noopener">Quero explicar minha situação</a>
+  </div>
+</div>
+
+<footer>
+  Dra. Ruth Moniélly, orientação acadêmica. Conheça também o site completo: <a href="https://www.draruthmonielly.com.br" target="_blank" rel="noopener">draruthmonielly.com.br</a>
+</footer>
+
+</body>
+</html>
